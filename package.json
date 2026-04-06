@@ -1,0 +1,41 @@
+{
+  "name": "homebridge-tuya-energy-monitor",
+  "version": "0.1.4",
+  "description": "Homebridge plugin for a Tuya energy monitor.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "config.schema.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "rimraf ./dist && tsc",
+    "watch": "tsc --watch",
+    "prepare": "npm run build",
+    "test": "echo \"No tests yet\"",
+    "lint": "echo \"Linting not configured yet\""
+  },
+  "keywords": [
+    "homebridge-plugin",
+    "homebridge",
+    "tuya",
+    "energy",
+    "monitor"
+  ],
+  "author": "john",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "homebridge": "^1.8.0",
+    "node": "^18.20.0 || ^20.17.0 || ^22.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.30",
+    "homebridge": "^1.8.5",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "pluginAlias": "TuyaEnergyPlatform",
+  "pluginType": "platform",
+  "singular": true,
+  "headerDisplay": "Homebridge plugin for a Tuya energy monitor.",
+  "footerDisplay": "Configure your Tuya Cloud credentials and target device to enable polling.",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Platform Name",
+        "type": "string",
+        "default": "Tuya Energy"
+      },
+      "deviceName": {
+        "title": "Displayed Accessory Name",
+        "type": "string",
+        "default": "Tuya Energy Monitor"
+      },
+      "clientId": {
+        "title": "Tuya Cloud Client ID",
+        "type": "string"
+      },
+      "secret": {
+        "title": "Tuya Cloud Secret",
+        "type": "string"
+      },
+      "deviceId": {
+        "title": "Tuya Device ID",
+        "type": "string"
+      },
+      "region": {
+        "title": "Tuya API Region",
+        "type": "string",
+        "default": "us",
+        "oneOf": [
+          {
+            "title": "United States",
+            "enum": [
+              "us"
+            ]
+          },
+          {
+            "title": "Europe",
+            "enum": [
+              "eu"
+            ]
+          },
+          {
+            "title": "China",
+            "enum": [
+              "cn"
+            ]
+          },
+          {
+            "title": "India",
+            "enum": [
+              "in"
+            ]
+          }
+        ]
+      },
+      "pollSeconds": {
+        "title": "Polling Interval (seconds)",
+        "type": "number",
+        "default": 30,
+        "minimum": 10
+      }
+    },
+    "required": [
+      "name"
+    ]
+  },
+  "form": [
+    "name",
+    "deviceName",
+    "clientId",
+    "secret",
+    "deviceId",
+    "region",
+    "pollSeconds"
+  ],
+  "display": {
+    "secret": {
+      "type": "password"
+    }
+  }
+}
